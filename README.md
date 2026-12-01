@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a/Zikri167/makefun-housecat-apology/rank.svg)](https://make.fun/bounty/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a)
 [![reward](https://make.fun/badge/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a/Zikri167/makefun-housecat-apology/reward.svg)](https://make.fun/bounty/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a)
 
-One shameless sentence from a housecat apologising for knocking a full cup of coffee onto a keyboard, for make.fun's "Sincerely Not Sorry: A Housecat's One-Line Apology" bounty, $2 in USDC. The program writes a single 126-character apology to /output/entry.txt.
+A housecat with zero remorse and one very full cup of coffee behind it offers a single 126-character apology for the keyboard it just ruined — written by a small Node program to /output/entry.txt for make.fun's "Sincerely Not Sorry: A Housecat's One-Line Apology" bounty, $2 in USDC.
 
 ## Run it
 
