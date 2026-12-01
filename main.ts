@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const LINE = "I'm sorry — not to you, to the coffee, which died doing what it loved: flooding the warm keys I had already claimed as my bed.";
+const LINE = "My apologies go to the coffee, not the keyboard — it gave its life so my whiskers could nap on the warmest keys, and the spill was simply gravity doing my bidding.";
 
 if (LINE.length < 1 || LINE.length > 200 || LINE.trim().length === 0) {
   throw new Error(`entry length ${LINE.length} outside gate 1-200`);
